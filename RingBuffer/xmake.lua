@@ -8,8 +8,13 @@ target("stream")
 	add_files("exam-stream.c", "src/*.c")
 	set_targetdir("build")
 
-target("ringbuffer")
+target("ringbuffer.a")
 	set_kind("static")
+	add_files("src/*.c")
+	set_targetdir("build/lib")
+
+target("ringbuffer.so")
+	set_kind("shared")
 	add_files("src/*.c")
 	set_targetdir("build/lib")
 --
