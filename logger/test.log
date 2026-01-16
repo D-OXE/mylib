@@ -1,0 +1,17 @@
+[2026-01-16 22:51:38] [Info ] Main thread: Logger test started
+[2026-01-16 22:51:38] [Info ] Thread 0 - log entry 0
+[2026-01-16 22:51:38] [Info ] Thread 1 - log entry 0
+[2026-01-16 22:51:38] [Info ] Thread 2 - log entry 0
+[2026-01-16 22:51:38] [Warn ] Thread 0 - log entry 1
+[2026-01-16 22:51:38] [Warn ] Thread 1 - log entry 1
+[2026-01-16 22:51:38] [Warn ] Thread 2 - log entry 1
+[2026-01-16 22:51:38] [Error] (utils.cpp:23) [worker_thread] Thread 0 - log entry 2
+[2026-01-16 22:51:38] [Error] (utils.cpp:23) [worker_thread] Thread 1 - log entry 2
+[2026-01-16 22:51:38] [Error] (utils.cpp:23) [worker_thread] Thread 2 - log entry 2
+[2026-01-16 22:51:38] [Info ] Thread 0 - log entry 3
+[2026-01-16 22:51:38] [Info ] Thread 1 - log entry 3
+[2026-01-16 22:51:38] [Info ] Thread 2 - log entry 3
+[2026-01-16 22:51:38] [Warn ] Thread 0 - log entry 4
+[2026-01-16 22:51:38] [Warn ] Thread 1 - log entry 4
+[2026-01-16 22:51:38] [Warn ] Thread 2 - log entry 4
+[2026-01-16 22:51:38] [Info ] Main thread: All threads finished. Test completed.

@@ -1,6 +1,7 @@
 #include "../include/logger.h"
 #include <iostream>
 #include <chrono>
+#include <iomanip>
 
 using namespace utils;
 
@@ -46,8 +47,8 @@ std::string Logger::generate_log_string(LogLevel level,const std::string& messag
 
 	std::string level_str;
 	switch (level) {
-	case LogLevel::INFO:  level_str = "Info"; break;
-	case LogLevel::WARN:  level_str = "Warn"; break;
+	case LogLevel::INFO:  level_str = "Info "; break;
+	case LogLevel::WARN:  level_str = "Warn "; break;
 	case LogLevel::ERROR: level_str = "Error"; break;
 	default:              level_str = "Other"; break;
 	}
